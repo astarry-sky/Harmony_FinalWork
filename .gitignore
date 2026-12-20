@@ -1,0 +1,15 @@
+build/
+.hvigor/
+.idea/
+oh_modules/
+.test/
+local.properties
+*.p12
+*.p7b
+*.cer
+*.hap
+*.pem
+*.zip
+*.mp4
+*.docx
+*.pdf

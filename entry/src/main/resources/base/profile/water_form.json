@@ -1,0 +1,17 @@
+{
+  "forms": [{
+    "name": "PlantToday",
+    "displayName": "植记 · 今日浇水",
+    "description": "查看到期植物，轻触打开植记",
+    "src": "./ets/PlantToday.ets",
+    "uiSyntax": "arkts",
+    "isDefault": true,
+    "colorMode": "auto",
+    "isDynamic": true,
+    "updateEnabled": true,
+    "scheduledUpdateTime": "00:05",
+    "updateDuration": 0,
+    "defaultDimension": "2*2",
+    "supportDimensions": ["2*2", "2*4"]
+  }]
+}

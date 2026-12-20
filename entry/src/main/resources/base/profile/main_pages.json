@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/PlantDetail",
+    "pages/PlantEdit",
+    "pages/CareRecords",
+    "pages/Statistics",
+    "pages/Knowledge",
+    "pages/Settings"
+  ]
+}
